@@ -8,12 +8,29 @@ from datetime import datetime, timezone
 AUTHORS = ["MeekDeer1805"]
 
 MIRRORS = [
-    "https://xcancel.com",
-    "https://nitter.poast.org",
-    "https://nitter.privacydev.net",
+    "https://nitter.jaydenha.uk",
+    "https://nitter.meowing.monster",
+    "https://nitter.pp.ua",
+    "https://nitter.kareem.one",
     "https://nitter.netbub.com",
     "https://xcopy.uk",
     "https://shitter.privacy2026.st",
+    "https://shi.meowing.de",
+    "https://nitter.mie.foundation",
+    "https://nitter.xitter.cc",
+    "https://xnologin.com",
+    "https://nitter.privacyredirect.com",
+    "https://nuku.trabun.org",
+    "https://nitter.catsarch.com",
+    "https://nitter.tiekoetter.com",
+    "https://nitter.mizuki.st",
+    "https://nitter.r4fo.com",
+    "https://nitter.ip6arpa.uk",
+    "https://lightbrd.com",
+    "https://nitter.space",
+    "https://xcancel.com",
+    "https://nitter.poast.org",
+    "https://nitter.privacydev.net",
 ]
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
